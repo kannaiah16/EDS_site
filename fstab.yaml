@@ -1,5 +1,5 @@
 mountpoints:
   /:
-    url: "https://author-p130360-e1272151.adobeaemcloud.com/bin/franklin.delivery/kannaiah16/EDS_site/main"
+    url: "https://raw.githubusercontent.com/kannaiah16/EDS_site/main"
     type: "markup"
     suffix: ".html"
